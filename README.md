@@ -2,7 +2,7 @@
 
 An interactive Power BI dashboard analyzing global retail transactions across five countries — covering revenue trends, category performance, regional distribution, payment behavior, and live transaction tracking, built on a ~300K-row retail dataset.
 
-<img width="1918" height="1078" alt="Image" src="https://github.com/user-attachments/assets/8176e5eb-7241-47b0-b491-6fba65233693" />
+<img width="1368" height="810" alt="Image" src="https://github.com/user-attachments/assets/1769a3b0-8224-48b7-940b-5d75b9d1afcd" />
 ---
 
 ## 🎯 Overview
