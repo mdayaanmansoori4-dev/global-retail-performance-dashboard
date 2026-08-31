@@ -77,7 +77,7 @@ This dashboard turns a raw, 300K-row global retail transaction dataset into a si
 
 If you have feedback, suggestions, or just want to connect — I'd love to hear from you.
 
-**[LinkedIn](www.linkedin.com/in/aayan-mansoori-a47a03362)**
+**[LinkedIn]**(www.linkedin.com/in/aayan-mansoori-a47a03362)
 
 ---
 **Author**
